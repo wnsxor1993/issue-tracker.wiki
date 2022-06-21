@@ -42,5 +42,4 @@
 - 보통 WebServer는 public 서브넷에 속하게 함
 - WAS는 private 서브넷에 두는게 보안상 좋긴한데, 편의상 보통 public에 둠
 - DB는 private 서브넷에 둠
-
----
+- RDS로 DB를 구축하고, private 서브넷에 두는게 좋은데 이 프로젝트에서는 편의상 private 서브넷에 ec2를 두고 이곳에서 구축하기로 함
