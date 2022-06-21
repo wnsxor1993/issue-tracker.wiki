@@ -35,3 +35,12 @@
 
 ## private 서브넷
 - IGW 규칙이 없는 서브넷. 인터넷에 열려있지 않다.
+
+---
+
+## EC2
+- 보통 WebServer는 public 서브넷에 속하게 함
+- WAS는 private 서브넷에 두는게 보안상 좋긴한데, 편의상 보통 public에 둠
+- DB는 private 서브넷에 둠
+
+---
